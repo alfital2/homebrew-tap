@@ -1,6 +1,6 @@
 cask "flickey" do
-  version "0.7.2"
-  sha256 "1cb4b244cc8a5f8e5169eb21816c2d99a127ab0b2ce0e6b48754d4c3a14c3902"
+  version "0.7.3"
+  sha256 "7628cc295277fe5b74bccfac2ddff5e30a32d1bba47b101939ec0684a0294e2c"
 
   url "https://github.com/alfital2/FlicKey/releases/download/v#{version}/FlicKey.dmg"
   name "FlicKey"
